@@ -95,6 +95,19 @@ Known Limitations
 Changes in every release: Bugs Fixed, New Functionality
 
 ----------------------------------------------------------------------
+Bugs fixed in ${ID_REL_BASE} (${ID_REL_BASE}/${ID_PATCH}) (${DATE})
+
+    HAS-701
+        Login commands could hang indefinitely and eventually exhaust
+        server.maxcommands when the service's own timeout response was lost in
+        transit.
+
+    HAS-723
+        P4 commands run by the extension now close the connection on completion.
+        Clients that kept their connection open would cause the idle connections
+        to accumulate.
+
+----------------------------------------------------------------------
 Bugs fixed in 2026.1 (2026.1/3003337) (2026/07/08)
 
     HAS-664 (Change #2967419)
