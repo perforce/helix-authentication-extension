@@ -95,7 +95,7 @@ Known Limitations
 Changes in every release: Bugs Fixed, New Functionality
 
 ----------------------------------------------------------------------
-Bugs fixed in ${ID_REL_BASE} (${ID_REL_BASE}/${ID_PATCH}) (${DATE})
+Bugs fixed in 2026.2 (2026.2/3183622) (2026/12/15)
 
     HAS-701 (Change #3036245)
         Login commands could hang indefinitely and eventually exhaust
